@@ -35,13 +35,12 @@ function showSkeletons() {
   `,
     )
     .join("");
-async function fetchMovies(searchTerm = "marvel") { 
-}
+
   moviesGrid.innerHTML = skeletons;
 }
 
 // Fetch Movies From API
-async function fetchMovies(searchTerm) {
+async function fetchMovies(searchTerm = "marvel") {
   showSkeletons();
 
   const res = await fetch(
